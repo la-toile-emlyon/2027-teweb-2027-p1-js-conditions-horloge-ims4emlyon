@@ -24,23 +24,28 @@ body {
 .morning {
    font-size: 16max;
    color: green;
+   background-color:green
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
    font-size: 14vmax;
    color: red;
+   background-color:cyan
 }
 
 /* Soir (18h - 21h) */
 .evening {
    font-size: 12vmax;
    color: cyan;
+   background-color:red
 }
 
 /* Nuit (21h - 6h) */
 .night {
    font-size: 10vmax;
    color: violet;
+   background-color:gray
 }
+
 
