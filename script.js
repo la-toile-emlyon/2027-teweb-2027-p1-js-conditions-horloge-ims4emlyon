@@ -6,24 +6,16 @@ function changeBackgroundByTime() {
    // Retirer toutes les classes existantes de body
    body.classList.remove('morning', 'afternoon', 'evening', 'night');
 
-   // CONDITIONS À ÉCRIRE ICI !!
-   // Dans les conditions on ajoute la classe appropriée en fonction de l'heure avec body.classList.add()
-   // De 6 à 12h -> c'est le matin
-   // De 12 à 17h -> c'est l'après-midi
-   // De 18 à 24h -> c'est la soir
-   // De 0 à 6h -> c'est la nuit   
-   // CONDITIONS À ÉCRIRE ICI !!
    
-//    if () {
-//        body.classList.add('morning');}
-//    } else if () {
-//        body.classList.add('afternoon');
-//    } else if () {
-//        body.classList.add('evening');
-//    } else {
-//        body.classList.add('night');
-//    }
-
+    if (currentHour<6) {
+        body.classList.add('night');
+    } else if (currentHour<12) {
+        body.classList.add('morning');
+    } else if (currentHour<17) {
+        body.classList.add('afternoon');
+    } else {
+        body.classList.add('evening');
+    }
 }
 
 
@@ -31,11 +23,13 @@ function changeBackgroundByTime() {
 function updateClock() {
    const clockElement = document.getElementById('clock');
    const currentTime = new Date();
-   let hours = currentTime.getHours().toString().padStart(2, '0');
+   let hours   = currentTime.getHours().toString().padStart(2, '0');
    let minutes = currentTime.getMinutes().toString().padStart(2, '0');
+   let seconds = currentTime.getSeconds().toString().padStart(2, '0');
+   
 
    // Format de l'heure (HH:MM:SS)
-   clockElement.textContent = `${hours}:${minutes}`;
+   clockElement.textContent = ` ${hours}:${minutes}:${seconds}` ;
 }
 
 // Appel de la fonction pour initialiser dès le chargement de la page
@@ -46,4 +40,5 @@ updateClock();
 setInterval(() => {
    updateClock();
 }, 1000);
+
 

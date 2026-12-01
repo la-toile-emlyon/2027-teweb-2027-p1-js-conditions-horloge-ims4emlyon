@@ -13,27 +13,34 @@ body {
    font-style: normal;
 }
 
+/*
 #clock {
-   font-size: 12vmax;
+   font-size: 18vmax;
    color: black;
 }
+*/
 
 /* Matin (6h - 12h) */
 .morning {
-   
+   font-size: 16max;
+   color: green;
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   
+   font-size: 14vmax;
+   color: red;
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   
+   font-size: 12vmax;
+   color: cyan;
 }
 
 /* Nuit (21h - 6h) */
 .night {
-   
+   font-size: 10vmax;
+   color: violet;
 }
+
